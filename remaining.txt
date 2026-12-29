@@ -1,0 +1,12 @@
+.gitignore
+.metadata
+analysis_options.yaml
+diag.err.log
+diag.out.log
+pubspec.lock
+pubspec.yaml
+README.md
+remaining.txt
+run.err.log
+run.out.log
+smart_quiz_app.iml
